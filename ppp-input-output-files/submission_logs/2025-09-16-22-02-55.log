@@ -1,0 +1,25 @@
+[DEBUG] 2025-09-16 GMT-0400 22:02:56.036: The Username is set to (keyring app): ashleyri@andrew.cmu.edu
+[DEBUG] 2025-09-16 GMT-0400 22:02:56.037: The Submission Password is set to (keyring app): ***
+[INFO] 2025-09-16 GMT-0400 22:02:56.037: Submission process STARTED.
+[INFO] 2025-09-16 GMT-0400 22:02:56.037: Asking for agreement.
+[DEBUG] 2025-09-16 GMT-0400 22:02:58.846: Agreement answer: I AGREE
+[DEBUG] 2025-09-16 GMT-0400 22:02:58.847: Task signature: sail2-project-author-io-sandb-rz6nknaq-v1-0d304472-a858-49da-99f0-e9ce725618f0
+[INFO] 2025-09-16 GMT-0400 22:02:58.848: Collecting information about context.
+[INFO] 2025-09-16 GMT-0400 22:02:58.966: Finding files for submission.
+[INFO] 2025-09-16 GMT-0400 22:02:58.966: Generating submission files for task 1.
+[INFO] 2025-09-16 GMT-0400 22:02:58.966: Evaluating task 1.
+[INFO] 2025-09-16 GMT-0400 22:03:03.598: Validating data set.
+[INFO] 2025-09-16 GMT-0400 22:03:03.653: Evaluating `filter_phone_calls`.
+[INFO] 2025-09-16 GMT-0400 22:03:03.653: Generating user's solution.
+[INFO] 2025-09-16 GMT-0400 22:03:07.924: Checking if the generated file exists.
+[INFO] 2025-09-16 GMT-0400 22:03:07.924: Evaluating the entries' area codes and timestamps.
+[INFO] 2025-09-16 GMT-0400 22:03:07.933: Generating reference solution.
+[INFO] 2025-09-16 GMT-0400 22:03:12.193: Compering the user's solution to the reference solution.
+[INFO] 2025-09-16 GMT-0400 22:03:12.232: Submission archive generated.
+[INFO] 2025-09-16 GMT-0400 22:03:12.232: Sending the submission to Sail() Auto-grading Service.
+[DEBUG] 2025-09-16 GMT-0400 22:03:13.809: AGS Success: True
+[DEBUG] 2025-09-16 GMT-0400 22:03:13.810: AGS Status: 200
+[DEBUG] 2025-09-16 GMT-0400 22:03:13.810: AGS Message: Your submission is in processing, submission token is: ashleyri@andrew.cmu.edu_project-author-io-sandb-rz6nknaq_0d304472-a858-49da-99f0-e9ce725618f0_1891634475 Wait and check your code, score and feedback on your Learning Management System.
+[INFO] 2025-09-16 GMT-0400 22:03:13.810: Finding files for cleanup.
+[INFO] 2025-09-16 GMT-0400 22:03:13.814: Cleanup finished.
+[INFO] 2025-09-16 GMT-0400 22:03:13.814: Submission process FINISHED.

@@ -1,0 +1,44 @@
+[DEBUG] 2025-09-18 GMT-0400 15:39:06.719: The Username is set to (keyring app): ashleyri@andrew.cmu.edu
+[DEBUG] 2025-09-18 GMT-0400 15:39:06.719: The Submission Password is set to (keyring app): ***
+[INFO] 2025-09-18 GMT-0400 15:39:06.719: Submission process STARTED.
+[INFO] 2025-09-18 GMT-0400 15:39:06.719: Asking for agreement.
+[DEBUG] 2025-09-18 GMT-0400 15:39:08.823: Agreement answer: I AGREE
+[DEBUG] 2025-09-18 GMT-0400 15:39:08.826: Task signature: sail2-project-author-io-sandb-rz6nknaq-v1-43a4e994-4fec-4055-b5b1-11bff8bf9539
+[INFO] 2025-09-18 GMT-0400 15:39:08.827: Collecting information about context.
+[INFO] 2025-09-18 GMT-0400 15:39:09.294: Finding files for submission.
+[INFO] 2025-09-18 GMT-0400 15:39:09.294: Generating submission files for task 2.
+[INFO] 2025-09-18 GMT-0400 15:39:09.294: Evaluating task 2.
+[ERROR] 2025-09-18 GMT-0400 15:41:39.265: An unexpected error has occurred.
+Traceback (most recent call last):
+  File "C:\Users\ashle\github_files\School_Projects\ppp-input-output-files\io-env\lib\site-packages\submitter_utils\submitter.pye", line 71, in run
+    PU)ZHlkV8dC@N5bdsSA^
+  File "C:\Users\ashle\github_files\School_Projects\ppp-input-output-files\io-env\lib\site-packages\submitter_utils\task_handler.pye", line 31, in generate_submission_archive
+    YZ&z<x{NTG0BVbX!Ngq}
+  File "C:\Users\ashle\github_files\School_Projects\ppp-input-output-files\io-env\lib\site-packages\submitter_utils\task_handler.pye", line 51, in __list_files_for_submission
+    72{&Qa$8><ryRRUSzO4?
+  File "C:\Users\ashle\github_files\School_Projects\ppp-input-output-files\io-env\lib\site-packages\submitter_utils\task_handler.pye", line 65, in __generate_task_specific_files
+    ^9oN(WHIbmlp_0QIJm5E
+  File "C:\Users\ashle\github_files\School_Projects\ppp-input-output-files\io-env\lib\site-packages\submitter_utils\tasks.pye", line 200, in task2
+    t7GjiUnjhtli;+G7&{>9
+  File "C:\Users\ashle\github_files\School_Projects\ppp-input-output-files\io-env\lib\site-packages\submitter_utils\test_utils.pye", line 25, in silent_import
+    y3kZ2G}Bvo&nGd>&DbpK
+  File "C:\Users\ashle\github_files\School_Projects\ppp-input-output-files\io-env\lib\site-packages\submitter_utils\test_utils.pye", line 23, in silent_import
+    FG%gLM+4lMgL#PQK~z0n
+  File "C:\Users\ashle\AppData\Local\Programs\Python\Python310\lib\importlib\__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\Users\ashle\github_files\School_Projects\ppp-input-output-files\task2.py", line 130, in <module>
+    export_redials_report(practice_data, out_file_path)
+  File "C:\Users\ashle\github_files\School_Projects\ppp-input-output-files\task2.py", line 104, in export_redials_report
+    os.makedirs(report_dir, exist_ok=True)
+  File "C:\Users\ashle\AppData\Local\Programs\Python\Python310\lib\os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileExistsError: [WinError 183] Cannot create a file when that file already exists: 'C:\\Users\\ashle\\PycharmProjects\\ml_practice\\tester_folder'
+[INFO] 2025-09-18 GMT-0400 15:41:39.325: Finding files for cleanup.
+[INFO] 2025-09-18 GMT-0400 15:41:39.325: Cleanup finished.
+[INFO] 2025-09-18 GMT-0400 15:41:39.325: Submission process FINISHED.

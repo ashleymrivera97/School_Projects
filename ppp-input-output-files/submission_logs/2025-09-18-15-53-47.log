@@ -1,0 +1,15 @@
+[DEBUG] 2025-09-18 GMT-0400 15:53:47.739: The Username is set to (keyring app): ashleyri@andrew.cmu.edu
+[DEBUG] 2025-09-18 GMT-0400 15:53:47.747: The Submission Password is set to (keyring app): ***
+[INFO] 2025-09-18 GMT-0400 15:53:47.748: Submission process STARTED.
+[INFO] 2025-09-18 GMT-0400 15:53:47.748: Asking for agreement.
+[DEBUG] 2025-09-18 GMT-0400 15:53:50.926: Agreement answer: I AGREE
+[DEBUG] 2025-09-18 GMT-0400 15:53:50.926: Task signature: sail2-project-author-io-sandb-rz6nknaq-v1-43a4e994-4fec-4055-b5b1-11bff8bf9539
+[INFO] 2025-09-18 GMT-0400 15:53:50.928: Collecting information about context.
+[INFO] 2025-09-18 GMT-0400 15:53:51.495: Finding files for submission.
+[INFO] 2025-09-18 GMT-0400 15:53:51.495: Generating submission files for task 2.
+[INFO] 2025-09-18 GMT-0400 15:53:51.495: Evaluating task 2.
+[INFO] 2025-09-18 GMT-0400 15:55:41.770: Validating data set.
+[CRITICAL] 2025-09-18 GMT-0400 15:55:41.771: The `data` directory is not as expected. Cannot proceed with the submission. Please, refer to the writeup to setup the `data` directory.
+[INFO] 2025-09-18 GMT-0400 15:55:41.771: Finding files for cleanup.
+[INFO] 2025-09-18 GMT-0400 15:55:41.777: Cleanup finished.
+[INFO] 2025-09-18 GMT-0400 15:55:41.777: Submission process FINISHED.
