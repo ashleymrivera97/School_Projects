@@ -1,0 +1,30 @@
+[DEBUG] 2025-09-22 GMT-0400 20:08:10.818: The Username is set to (keyring app): ashleyri@andrew.cmu.edu
+[DEBUG] 2025-09-22 GMT-0400 20:08:10.819: The Submission Password is set to (keyring app): ***
+[INFO] 2025-09-22 GMT-0400 20:08:10.819: Submission process STARTED.
+[INFO] 2025-09-22 GMT-0400 20:08:10.819: Asking for agreement.
+[DEBUG] 2025-09-22 GMT-0400 20:08:12.237: Agreement answer: I AGREE
+[DEBUG] 2025-09-22 GMT-0400 20:08:12.237: Task signature: sail2-project-author-classes-o-hcjnaayu-v2-d6640fb4-323c-445c-ba85-c80099528be8
+[INFO] 2025-09-22 GMT-0400 20:08:12.237: Collecting information about context.
+[INFO] 2025-09-22 GMT-0400 20:08:12.595: Finding files for submission.
+[INFO] 2025-09-22 GMT-0400 20:08:12.595: Generating submission files for task 4.
+[INFO] 2025-09-22 GMT-0400 20:08:12.595: Evaluating task 4.
+[ERROR] 2025-09-22 GMT-0400 20:08:12.644: An unexpected error has occurred.
+Traceback (most recent call last):
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\submitter.pye", line 70, in run
+    ,$tmf-UR9QO`7m3:/ZUOC`Mr"HEG@322'^F
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\task_handler.pye", line 31, in generate_submission_archive
+    ONMZG-M0.d4^.q^W*/O-kA!&&F=,HOemS^G
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\task_handler.pye", line 51, in __list_files_for_submission
+    )QtuUN&-8jD=?N"m9rd:_#TXTUSTI4'[SAo
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\task_handler.pye", line 65, in __generate_task_specific_files
+    Hqt-[p'3jY=H$l-q3'VP4?99HU'p@LC(3G!
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\tasks.pye", line 453, in task4
+    k(o\O%.,L.R@K8;iI](Xo3fj>?R?8r6sej!
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\test_utils.pye", line 503, in test_func_against_ref_err
+    7C#6OZh9NrgR\HY5#cHPqjr@DVL,6]B^.#"
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\utils.py", line 16, in validate_positive_number
+    elif number <= 0 and (isinstance(number, int) or isinstance(number, float)):
+TypeError: '<=' not supported between instances of 'builtin_function_or_method' and 'int'
+[INFO] 2025-09-22 GMT-0400 20:08:12.652: Finding files for cleanup.
+[INFO] 2025-09-22 GMT-0400 20:08:12.652: Cleanup finished.
+[INFO] 2025-09-22 GMT-0400 20:08:12.652: Submission process FINISHED.

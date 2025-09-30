@@ -1,0 +1,32 @@
+[DEBUG] 2025-09-23 GMT-0400 11:47:18.161: The Username is set to (keyring app): ashleyri@andrew.cmu.edu
+[DEBUG] 2025-09-23 GMT-0400 11:47:18.161: The Submission Password is set to (keyring app): ***
+[INFO] 2025-09-23 GMT-0400 11:47:18.161: Submission process STARTED.
+[INFO] 2025-09-23 GMT-0400 11:47:18.161: Asking for agreement.
+[DEBUG] 2025-09-23 GMT-0400 11:47:21.380: Agreement answer: I AGREE
+[DEBUG] 2025-09-23 GMT-0400 11:47:21.380: Task signature: sail2-project-author-classes-o-hcjnaayu-v2-9e3bbc5b-34fe-4c23-9a43-0a45034918d4
+[INFO] 2025-09-23 GMT-0400 11:47:21.381: Collecting information about context.
+[INFO] 2025-09-23 GMT-0400 11:47:21.727: Finding files for submission.
+[INFO] 2025-09-23 GMT-0400 11:47:21.727: Generating submission files for task 6.
+[INFO] 2025-09-23 GMT-0400 11:47:21.727: Evaluating task 6.
+[ERROR] 2025-09-23 GMT-0400 11:47:21.801: An unexpected error has occurred.
+Traceback (most recent call last):
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\submitter.pye", line 70, in run
+    ,$tmf-UR9QO`7m3:/ZUOC`Mr"HEG@322'^F
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\task_handler.pye", line 31, in generate_submission_archive
+    ONMZG-M0.d4^.q^W*/O-kA!&&F=,HOemS^G
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\task_handler.pye", line 51, in __list_files_for_submission
+    )QtuUN&-8jD=?N"m9rd:_#TXTUSTI4'[SAo
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\task_handler.pye", line 65, in __generate_task_specific_files
+    Hqt-[p'3jY=H$l-q3'VP4?99HU'p@LC(3G!
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\tasks.pye", line 1040, in task6
+    +9i],]UI>>n'i1TAB&tXr;9LBrMeSsA0Yg8
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\test_utils.pye", line 329, in test_class
+    )JoG=k--Wumo!Ga\[2H8e?[0VI'J;#Vp@Tb
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\test_utils.pye", line 164, in test_methods
+    M?*>F'c.D4-pmO:TY>Pfa?^A%oB]KD:nJ6B
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\geometric_shapes.py", line 15, in __eq__
+    if self.__name == other.__name:
+AttributeError: 'NoneType' object has no attribute '_GeometricShape__name'
+[INFO] 2025-09-23 GMT-0400 11:47:21.801: Finding files for cleanup.
+[INFO] 2025-09-23 GMT-0400 11:47:21.809: Cleanup finished.
+[INFO] 2025-09-23 GMT-0400 11:47:21.809: Submission process FINISHED.

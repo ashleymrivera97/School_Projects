@@ -1,0 +1,18 @@
+[DEBUG] 2025-09-22 GMT-0400 15:40:46.573: The Username is set to (keyring app): ashleyri@andrew.cmu.edu
+[DEBUG] 2025-09-22 GMT-0400 15:40:46.573: The Submission Password is set to (keyring app): ***
+[INFO] 2025-09-22 GMT-0400 15:40:46.573: Submission process STARTED.
+[INFO] 2025-09-22 GMT-0400 15:40:46.573: Asking for agreement.
+[DEBUG] 2025-09-22 GMT-0400 15:40:48.863: Agreement answer: I AGREE
+[DEBUG] 2025-09-22 GMT-0400 15:40:48.863: Task signature: sail2-project-author-classes-o-hcjnaayu-v2-2be22140-7ca8-4f10-8002-818e50c47d08
+[INFO] 2025-09-22 GMT-0400 15:40:48.863: Collecting information about context.
+[INFO] 2025-09-22 GMT-0400 15:40:49.224: Finding files for submission.
+[INFO] 2025-09-22 GMT-0400 15:40:49.224: Generating submission files for task 2.
+[INFO] 2025-09-22 GMT-0400 15:40:49.224: Evaluating task 2.
+[INFO] 2025-09-22 GMT-0400 15:40:49.450: Submission archive generated.
+[INFO] 2025-09-22 GMT-0400 15:40:49.450: Sending the submission to Sail() Auto-grading Service.
+[DEBUG] 2025-09-22 GMT-0400 15:40:51.354: AGS Success: True
+[DEBUG] 2025-09-22 GMT-0400 15:40:51.354: AGS Status: 200
+[DEBUG] 2025-09-22 GMT-0400 15:40:51.354: AGS Message: Your submission is in processing, submission token is: ashleyri@andrew.cmu.edu_project-author-classes-o-hcjnaayu_2be22140-7ca8-4f10-8002-818e50c47d08_256165069 Wait and check your code, score and feedback on your Learning Management System.
+[INFO] 2025-09-22 GMT-0400 15:40:51.358: Finding files for cleanup.
+[INFO] 2025-09-22 GMT-0400 15:40:51.359: Cleanup finished.
+[INFO] 2025-09-22 GMT-0400 15:40:51.359: Submission process FINISHED.

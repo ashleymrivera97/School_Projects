@@ -1,0 +1,44 @@
+[DEBUG] 2025-09-22 GMT-0400 20:18:28.315: The Username is set to (keyring app): ashleyri@andrew.cmu.edu
+[DEBUG] 2025-09-22 GMT-0400 20:18:28.315: The Submission Password is set to (keyring app): ***
+[INFO] 2025-09-22 GMT-0400 20:18:28.315: Submission process STARTED.
+[INFO] 2025-09-22 GMT-0400 20:18:28.315: Asking for agreement.
+[DEBUG] 2025-09-22 GMT-0400 20:18:30.672: Agreement answer: I AGREE
+[DEBUG] 2025-09-22 GMT-0400 20:18:30.672: Task signature: sail2-project-author-classes-o-hcjnaayu-v2-d6640fb4-323c-445c-ba85-c80099528be8
+[INFO] 2025-09-22 GMT-0400 20:18:30.672: Collecting information about context.
+[INFO] 2025-09-22 GMT-0400 20:18:31.097: Finding files for submission.
+[INFO] 2025-09-22 GMT-0400 20:18:31.097: Generating submission files for task 4.
+[INFO] 2025-09-22 GMT-0400 20:18:31.097: Evaluating task 4.
+[ERROR] 2025-09-22 GMT-0400 20:18:31.101: An unexpected error has occurred.
+Traceback (most recent call last):
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\submitter.pye", line 70, in run
+    ,$tmf-UR9QO`7m3:/ZUOC`Mr"HEG@322'^F
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\task_handler.pye", line 31, in generate_submission_archive
+    ONMZG-M0.d4^.q^W*/O-kA!&&F=,HOemS^G
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\task_handler.pye", line 51, in __list_files_for_submission
+    )QtuUN&-8jD=?N"m9rd:_#TXTUSTI4'[SAo
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\task_handler.pye", line 65, in __generate_task_specific_files
+    Hqt-[p'3jY=H$l-q3'VP4?99HU'p@LC(3G!
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\tasks.pye", line 440, in task4
+    8qJ1)HKkdSfZt>7:!4$&G"k^DLa9Wek&DR%
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\test_utils.pye", line 345, in silent_import
+    '>'LIq.jb\khpHZ'0A&hcVKGIk`Oc&?q9LP
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\p4-env\lib\site-packages\submitter_utils\test_utils.pye", line 343, in silent_import
+    .i,FHT=kR(BIg_Rk$m2TS^:fi[L[.CmPq?k
+  File "C:\Users\ashle\AppData\Local\Programs\Python\Python310\lib\importlib\__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\geometric_shapes.py", line 3, in <module>
+    from utils import validate_non_empty_string, validate_positive_number
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\utils.py", line 25, in <module>
+    validate_non_empty_string(isinstance)
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p4-classes-objects\utils.py", line 23, in validate_non_empty_string
+    raise InvalidArgumentError(string, msg)
+utils.InvalidArgumentError: The `<built-in function isinstance>` (type `<class 'builtin_function_or_method'>`) is invalid. The argument must be a non-empty string.
+[INFO] 2025-09-22 GMT-0400 20:18:31.156: Finding files for cleanup.
+[INFO] 2025-09-22 GMT-0400 20:18:31.157: Cleanup finished.
+[INFO] 2025-09-22 GMT-0400 20:18:31.157: Submission process FINISHED.
