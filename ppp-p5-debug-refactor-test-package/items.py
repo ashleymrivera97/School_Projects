@@ -8,8 +8,10 @@ class Item:
         if type(name) != str or not name:
             raise InvalidItemNameError(name)
         self.name = name
+        
         if not isinstance(price, (float, int)) or not price > 0:
             raise InvalidItemPriceError(price)
+
         self.price = round(price, 2)
 
     def get_order(self):

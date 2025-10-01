@@ -1,0 +1,32 @@
+[DEBUG] 2025-09-30 GMT-0400 20:12:45.280: The Username is set to (keyring app): ashleyri@andrew.cmu.edu
+[DEBUG] 2025-09-30 GMT-0400 20:12:45.280: The Submission Password is set to (keyring app): ***
+[INFO] 2025-09-30 GMT-0400 20:12:45.280: Submission process STARTED.
+[INFO] 2025-09-30 GMT-0400 20:12:45.280: Asking for agreement.
+[DEBUG] 2025-09-30 GMT-0400 20:12:47.964: Agreement answer: I AGREE
+[DEBUG] 2025-09-30 GMT-0400 20:12:47.966: Task signature: sail2-project-author-debugging-43g8qo9g-v3-9b61b6c8-639f-426e-9644-a9c0178a7b7c
+[INFO] 2025-09-30 GMT-0400 20:12:47.966: Collecting information about context.
+[INFO] 2025-09-30 GMT-0400 20:12:48.336: Finding files for submission.
+[INFO] 2025-09-30 GMT-0400 20:12:48.336: Generating submission files for task 1.
+[INFO] 2025-09-30 GMT-0400 20:12:48.336: Evaluating task 1.
+[ERROR] 2025-09-30 GMT-0400 20:12:48.384: An unexpected error has occurred.
+Traceback (most recent call last):
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p5-debug-refactor-test-package\p5-env\lib\site-packages\submitter_utils\submitter.pye", line 70, in run
+    dj>`aexct*ny9>dWMLaJ
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p5-debug-refactor-test-package\p5-env\lib\site-packages\submitter_utils\task_handler.pye", line 31, in generate_submission_archive
+    YZ&z<x{NTG0BVbX!Ngq}
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p5-debug-refactor-test-package\p5-env\lib\site-packages\submitter_utils\task_handler.pye", line 51, in __list_files_for_submission
+    72{&Qa$8><ryRRUSzO4?
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p5-debug-refactor-test-package\p5-env\lib\site-packages\submitter_utils\task_handler.pye", line 65, in __generate_task_specific_files
+    ^9oN(WHIbmlp_0QIJm5E
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p5-debug-refactor-test-package\p5-env\lib\site-packages\submitter_utils\tasks.pye", line 23, in task1
+    ?pyT-S-C1orjlmiwZD5)
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p5-debug-refactor-test-package\p5-env\lib\site-packages\submitter_utils\test_utils.pye", line 427, in assess_shopping_list_original
+    *eNMbbsk2A1CCHU%hy=}
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p5-debug-refactor-test-package\p5-env\lib\site-packages\submitter_utils\test_utils.pye", line 102, in test_error_throwing
+    b^zhhRlgihV~Q-NtqIP>
+  File "C:\Users\ashle\github_files\School_Projects\ppp-p5-debug-refactor-test-package\items.py", line 14, in __init__
+    price = float(price)
+ValueError: could not convert string to float: 'rpazdasepmbmxmbeppi'
+[INFO] 2025-09-30 GMT-0400 20:12:48.384: Finding files for cleanup.
+[INFO] 2025-09-30 GMT-0400 20:12:48.384: Cleanup finished.
+[INFO] 2025-09-30 GMT-0400 20:12:48.384: Submission process FINISHED.
