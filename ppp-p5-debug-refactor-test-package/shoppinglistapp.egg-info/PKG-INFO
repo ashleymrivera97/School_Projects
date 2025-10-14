@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: shoppinglistapp
+Version: 1.0.0
+Summary: Addition and Subtraction Practice App
+Home-page: https://whatever.org/
+Author: Ashley Rivera
+Author-email: ashmrivera97@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: summary

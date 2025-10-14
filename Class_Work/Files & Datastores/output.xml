@@ -1,0 +1,32 @@
+<movies>
+ <movie id="1" language="English">
+  <title>2001: A Space Odyssey</title>
+  <director>Stanley Kubrick</director>
+  <year>1968</year>
+  <rating>8.3</rating>
+ </movie>
+ <movie id="2" language="French">
+  <title>Am&#233;lie</title>
+  <director>Jean-Pierre Jeunet</director>
+  <year>2001</year>
+  <rating>8.3</rating>
+ </movie>
+ <movie id="3" language="English">
+  <title>The King's Speech</title>
+  <director>Tom Hooper</director>
+  <year>2010</year>
+  <rating>8.0</rating>
+ </movie>
+ <movie id="4" language="English">
+  <title>Willy Wonka &amp; the Chocolate Factory</title>
+  <director>Mel Stuart</director>
+  <year>1971</year>
+  <rating>7.8</rating>
+ </movie>
+ <movie id="5" language="English">
+  <title>The Good, the Bad and the Ugly</title>
+  <director>Sergio Leone</director>
+  <year>1966</year>
+  <rating>8.8</rating>
+ </movie>
+</movies>
